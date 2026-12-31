@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "uk.co.brightonparttimer/jobs",
+  "title": "Brighton PartTimer — Brighton & Hove Part-Time Jobs",
+  "description": "Search daily-verified Brighton & Hove part-time jobs, bus/rail commutes, and local employer pay.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.brightonparttimer.co.uk/ai/",
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/Pedipedro96/brighton-parttimer-mcp"
+  },
+  "icons": [
+    {
+      "src": "https://www.brightonparttimer.co.uk/static/images/mcp-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.brightonparttimer.co.uk/mcp"
+    }
+  ]
+}
